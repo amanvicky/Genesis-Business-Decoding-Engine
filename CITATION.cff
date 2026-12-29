@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Genesis in your research or work, please cite it as below."
+title: "Genesis — Business Decoding Engine"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/Genesis-Business-Decoding-Engine"
+url: "https://github.com/amanvicky/Genesis-Business-Decoding-Engine"
+license: MIT
+version: "1.14.0"
+date-released: "2026-11-12"
+abstract: "Free, open-source, keyless venture intelligence: an 18-agent pipeline (Next.js + FastAPI) that turns a company name, URL, or rough idea into a sourced research brief, with SEC EDGAR filing history and adversarial red-team review."
+keywords:
+  - venture-intelligence
+  - due-diligence
+  - ai-agents
+  - sec-edgar
+  - open-source

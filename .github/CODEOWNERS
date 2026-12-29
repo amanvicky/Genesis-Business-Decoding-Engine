@@ -1,0 +1,8 @@
+# Default owner for everything in this repository.
+* @amanvicky
+
+# Security-sensitive and release-critical paths.
+/.github/ @amanvicky
+/SECURITY.md @amanvicky
+/backend/ @amanvicky
+/frontend/ @amanvicky
