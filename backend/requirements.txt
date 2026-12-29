@@ -2,5 +2,5 @@ fastapi>=0.168.5
 uvicorn[standard]>=0.30
 httpx[socks]>=0.29.0
 beautifulsoup4>=4.12
-pydantic>=2.7
+pydantic>=2.14.4
 pydantic-settings>=2.3
