@@ -6,13 +6,18 @@ semantic versioning; full notes for each release are on the
 
 ## Unreleased
 
+## [1.14.1] - 2026-12-29
+
+Maintenance release: no feature changes.
+
 ### Added
 - Security policy, support guide, structured issue forms, pull request template,
   code of conduct, maintainer guide, citation file and code owners.
 - Private vulnerability reporting enabled for secure disclosure.
 - Dependabot weekly update checks for GitHub Actions, the Python backend and
   the frontend; first round of dependency updates merged after green CI
-  (actions/checkout, actions/setup-python, httpx, pydantic, FastAPI, postcss).
+  (actions/checkout, actions/setup-python, httpx, pydantic, FastAPI, postcss,
+  beautifulsoup4, pydantic-settings).
 
 ## [1.14.0] - 2026-11-12
 
